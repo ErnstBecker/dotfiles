@@ -12,7 +12,7 @@ binds {
 	Mod+T     { spawn "kitty"; }
 	Mod+E     { spawn "zen"; }
 	Mod+N     { spawn "thunar"; }
-	Mod+Space { spawn-sh "quickshell ipc call launcher toggle"; }
+	Mod+Space { spawn-sh "~/.local/bin/launcher.sh"; }
 
 	// WINDOWS
 	Mod+Q  repeat=false { close-window; }
@@ -41,10 +41,10 @@ binds {
 	Mod+Alt+J { set-window-height "+10%"; }
 
 	// WORKSPACES
-	Mod+J { focus-workspace-down; }
-	Mod+K { focus-workspace-up; }
-	Mod+Ctrl+J { move-column-to-workspace-down; }
-	Mod+Ctrl+K { move-column-to-workspace-up; }
+	Mod+J { focus-window-or-workspace-down; }
+	Mod+K { focus-window-or-workspace-up; }
+	Mod+Ctrl+J { move-window-down-or-to-workspace-down; }
+	Mod+Ctrl+K { move-window-up-or-to-workspace-up; }
 
 	Mod+WheelScrollDown      cooldown-ms=150 { focus-workspace-down; }
 	Mod+WheelScrollUp        cooldown-ms=150 { focus-workspace-up; }
