@@ -11,7 +11,7 @@ window-rule {
 }
 
 window-rule {
-	match app-id="^kitty$"
+	match app-id="Alacritty|kitty|ghostty"
 	open-maximized false
 }
 
