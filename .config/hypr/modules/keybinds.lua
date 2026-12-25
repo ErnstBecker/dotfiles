@@ -8,7 +8,7 @@ local terminal    = "kitty"
 local browser     = "zen"
 local files       = "thunar"
 local music       = "spotify"
-local menu        = mainScripts .. "/run_rofi.sh"
+local menu        = mainScripts .. "/launcher.sh"
 
 -- Programs
 hl.bind(mainMod .. " + T",     hl.dsp.exec_cmd(terminal))
