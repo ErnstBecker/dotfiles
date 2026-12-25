@@ -7,53 +7,56 @@
 			"left": 2
 		},
 		"color": {
-			"1": "red",
+			"1": "38;5;1",
 			"2": "white"
 		}
 	},
 	"display": {
-		"separator": " • "
+		"separator": " • ",
+		"color": {
+			"keys": "38;5;1"
+		}
 	},
 	"modules": [
 		{
 			"type": "os",
 			"format": "{2}",
-			"key": "\u001b[31mE R N S T"
+			"key": "E R N S T"
 		},
 		{
 			"type": "break"
 		},
 		{
 			"type": "uptime",
-			"key": "\u001b[31m"
+			"key": ""
 		},
 		{
 			"type": "memory",
-			"key": "\u001b[31m󰍛"
+			"key": "󰍛"
 		},
 		{
 			"type": "packages",
-			"key": "\u001b[31m󰏖"
+			"key": "󰏖"
 		},
 		{
 			"type": "terminal",
 			"format": "{1}",
-			"key": "\u001b[31m"
+			"key": ""
 		},
 		{
 			"type": "shell",
 			"format": "{1}",
-			"key": "\u001b[31m"
+			"key": ""
 		},
 		{
 			"type": "wm",
 			"format": "{2}",
-			"key": "\u001b[31m"
+			"key": ""
 		},
 		{
 			"type": "custom",
 			"format": "codeberg.org/ErnstBecker",
-			"key": "\u001b[31m"
+			"key": ""
 		},
 		{
 			"type": "custom",
