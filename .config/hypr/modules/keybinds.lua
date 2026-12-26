@@ -81,5 +81,5 @@ for _, k in ipairs(playbackKeys) do
 end
 
 -- Screenshot
-hl.bind("PRINT",                   hl.dsp.exec_cmd([[grim - | tee ~/media/screenshots/screenshot-$(date +'%Y-%m-%d_%H-%M-%S').png | wl-copy]]))
-hl.bind(mainMod .. " + SHIFT + S", hl.dsp.exec_cmd([[grim -g "$(slurp)" - | tee ~/media/screenshots/screenshot-$(date +'%Y-%m-%d_%H-%M-%S').png | wl-copy]]))
+hl.bind("PRINT",                   hl.dsp.exec_cmd(mainScripts .. "/screenshot.sh"))
+hl.bind(mainMod .. " + SHIFT + S", hl.dsp.exec_cmd(mainScripts .. "/screenshot.sh region"))

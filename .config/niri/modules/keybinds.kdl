@@ -60,6 +60,6 @@ binds {
 	XF86MonBrightnessDown allow-when-locked=true { spawn-sh "brightnessctl s 10%-"; }
 
 	// SCREENSHOT
-	Print { spawn-sh "grim - | tee ~/media/screenshots/screenshot-$(date +'%Y-%m-%d_%H-%M-%S').png | wl-copy"; }
-	Mod+Shift+S { spawn-sh "grim -g \"$(slurp)\" - | tee ~/media/screenshots/screenshot-$(date +'%Y-%m-%d_%H-%M-%S').png | wl-copy"; }
+	Print { spawn-sh "~/.local/bin/screenshot.sh"; }
+	Mod+Shift+S { spawn-sh "~/.local/bin/screenshot.sh region"; }
 }
