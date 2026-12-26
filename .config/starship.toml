@@ -1,12 +1,16 @@
 format = "$username$directory$git_branch$git_status$cmd_duration\n$character"
 add_newline = false
+palette = "custom"
+
+[palettes.custom]
+accent = "1"
 
 [username]
-format = "[$user](red) on "
+format = "[$user](accent) on "
 show_always = true
 
 [directory]
-style = "red"
+style = "accent"
 format = "[$path]($style)"
 truncate_to_repo = false
 
@@ -24,7 +28,7 @@ untracked = ""
 format = "[$staged](yellow)[$modified](yellow)[$deleted](red)[$renamed](blue)[$ahead](green)[$behind](red) "
 
 [cmd_duration]
-style = "red"
+style = "accent"
 min_time = 1000
 format = "\nRun in [$duration]($style)"
 
